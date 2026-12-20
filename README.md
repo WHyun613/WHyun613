@@ -5,9 +5,9 @@
   <p>我是 <strong>WH_yun</strong>，在做格斗游戏赛事平台 <strong>ComboCloud</strong>。</p>
 
   <p>
-    <a href="https://combocloud.top/"><img src="assets/web.svg" width="100" alt="打开网页版"></a>
-    <a href="#qq-机器人"><img src="assets/qq.svg" width="100" alt="查看 QQ 机器人指令"></a>
-    <a href="#微信小程序"><img src="assets/mini.svg" width="100" alt="查看微信小程序名称"></a>
+    <a href="https://combocloud.top/"><img src="assets/web.svg" width="90" alt="打开网页版"></a>
+    <a href="#qq-机器人"><img src="assets/qq.svg" width="90" alt="查看 QQ 机器人指令"></a>
+    <a href="#微信小程序"><img src="assets/mini.svg" width="90" alt="查看微信小程序名称"></a>
   </p>
 
   <p>
