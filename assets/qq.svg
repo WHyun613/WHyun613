@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="32" viewBox="0 0 104 32">
+  <title>QQ 机器人</title>
+  <path fill="#1266cc" d="M6 0h98l-6 32H0z"/>
+  <g fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" transform="translate(3)"><path d="M16 7v3M7 15v4m18-4v4"/><rect x="9" y="11" width="14" height="12" rx="3"/><path d="M13.5 16v2m5-2v2"/></g>
+  <text x="62" y="21" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="12.5" fill="#fff">QQ 机器人</text>
+</svg>
